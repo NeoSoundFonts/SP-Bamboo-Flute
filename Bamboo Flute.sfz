@@ -1,0 +1,372 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Bamboo Flute.sf2
+// Author    : Simone Piervergili
+// Copyright : Libre
+// Date      : 2026/08/12
+// Comment   : 
+
+<group>
+pan=-100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\BambooFlute 072L.wav
+lokey=0 hikey=72
+pitch_keycenter=72
+lovel=1 hivel=127
+offset=0
+end=112108
+loop_start=87567
+loop_end=98619
+
+<region>
+sample=samples\BambooFlute 074L.wav
+lokey=73 hikey=74
+pitch_keycenter=74
+lovel=1 hivel=127
+offset=0
+end=128613
+loop_start=97089
+loop_end=116320
+
+<region>
+sample=samples\BambooFlute 076L.wav
+lokey=75 hikey=76
+pitch_keycenter=76
+lovel=1 hivel=127
+offset=0
+end=137154
+loop_start=115788
+loop_end=133441
+
+<region>
+sample=samples\BambooFlute 077L.wav
+lokey=77 hikey=77
+pitch_keycenter=77
+lovel=1 hivel=127
+offset=0
+end=130743
+loop_start=100634
+loop_end=116965
+
+<region>
+sample=samples\BambooFlute 079L.wav
+lokey=78 hikey=79
+pitch_keycenter=79
+lovel=1 hivel=127
+offset=0
+end=117089
+loop_start=100100
+loop_end=114753
+
+<region>
+sample=samples\BambooFlute 081L.wav
+lokey=80 hikey=81
+pitch_keycenter=81
+lovel=1 hivel=127
+offset=0
+end=110644
+loop_start=86258
+loop_end=99318
+
+<region>
+sample=samples\BambooFlute 082L.wav
+lokey=82 hikey=82
+pitch_keycenter=82
+lovel=1 hivel=127
+offset=0
+end=112244
+loop_start=94919
+loop_end=107151
+
+<region>
+sample=samples\BambooFlute 084L.wav
+lokey=83 hikey=84
+pitch_keycenter=84
+lovel=1 hivel=127
+offset=0
+end=107900
+loop_start=81092
+loop_end=92071
+
+<region>
+sample=samples\BambooFlute 086L.wav
+lokey=85 hikey=86
+pitch_keycenter=86
+lovel=1 hivel=127
+offset=0
+end=124919
+loop_start=99150
+loop_end=118956
+
+<region>
+sample=samples\BambooFlute 087L.wav
+lokey=87 hikey=87
+pitch_keycenter=87
+lovel=1 hivel=127
+offset=0
+end=140002
+loop_start=117430
+loop_end=135152
+
+<region>
+sample=samples\BambooFlute 089L.wav
+lokey=88 hikey=89
+pitch_keycenter=89
+lovel=1 hivel=127
+offset=0
+end=89131
+loop_start=73518
+loop_end=81779
+
+<region>
+sample=samples\BambooFlute 090L.wav
+lokey=90 hikey=102
+pitch_keycenter=90
+lovel=1 hivel=127
+offset=0
+end=86886
+loop_start=73982
+loop_end=81457
+
+<group>
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Shaku-like 2.wav
+pitch_keycenter=77
+offset=0
+end=80793
+loop_start=70745
+loop_end=78709
+
+<group>
+pan=-100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Trill G6 -R.wav
+pitch_keycenter=91
+offset=0
+end=70529
+loop_start=52212
+loop_end=59576
+
+<group>
+pan=100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\BambooFlute 072R.wav
+lokey=0 hikey=72
+pitch_keycenter=72
+lovel=1 hivel=127
+offset=0
+end=112108
+loop_start=87567
+loop_end=98619
+
+<region>
+sample=samples\BambooFlute 074R.wav
+lokey=73 hikey=74
+pitch_keycenter=74
+lovel=1 hivel=127
+offset=0
+end=128613
+loop_start=97089
+loop_end=116320
+
+<region>
+sample=samples\BambooFlute 076R.wav
+lokey=75 hikey=76
+pitch_keycenter=76
+lovel=1 hivel=127
+offset=0
+end=137154
+loop_start=115788
+loop_end=133441
+
+<region>
+sample=samples\BambooFlute 077R.wav
+lokey=77 hikey=77
+pitch_keycenter=77
+lovel=1 hivel=127
+offset=0
+end=130743
+loop_start=100634
+loop_end=116965
+
+<region>
+sample=samples\BambooFlute 079R.wav
+lokey=78 hikey=79
+pitch_keycenter=79
+lovel=1 hivel=127
+offset=0
+end=117089
+loop_start=100100
+loop_end=114753
+
+<region>
+sample=samples\BambooFlute 081R.wav
+lokey=80 hikey=81
+pitch_keycenter=81
+lovel=1 hivel=127
+offset=0
+end=110644
+loop_start=86258
+loop_end=99318
+
+<region>
+sample=samples\BambooFlute 082R.wav
+lokey=82 hikey=82
+pitch_keycenter=82
+lovel=1 hivel=127
+offset=0
+end=112244
+loop_start=94919
+loop_end=107151
+
+<region>
+sample=samples\BambooFlute 084R.wav
+lokey=83 hikey=84
+pitch_keycenter=84
+lovel=1 hivel=127
+offset=0
+end=107900
+loop_start=81092
+loop_end=92071
+
+<region>
+sample=samples\BambooFlute 086R.wav
+lokey=85 hikey=86
+pitch_keycenter=86
+lovel=1 hivel=127
+offset=0
+end=124919
+loop_start=99150
+loop_end=118956
+
+<region>
+sample=samples\BambooFlute 087R.wav
+lokey=87 hikey=87
+pitch_keycenter=87
+lovel=1 hivel=127
+offset=0
+end=140002
+loop_start=117430
+loop_end=135152
+
+<region>
+sample=samples\BambooFlute 089R.wav
+lokey=88 hikey=89
+pitch_keycenter=89
+lovel=1 hivel=127
+offset=0
+end=89131
+loop_start=73518
+loop_end=81779
+
+<region>
+sample=samples\BambooFlute 090R.wav
+lokey=90 hikey=102
+pitch_keycenter=90
+lovel=1 hivel=127
+offset=0
+end=86886
+loop_start=73982
+loop_end=81457
+
+<group>
+pan=-100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Shaku-like 1 -R.wav
+pitch_keycenter=77
+offset=0
+end=43578
+loop_start=35612
+loop_end=39646
+
+<group>
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Trill C6.wav
+pitch_keycenter=84
+offset=0
+end=87706
+loop_start=70019
+loop_end=80791
+
+<group>
+pan=100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Shaku-like 1 -L.wav
+pitch_keycenter=77
+offset=0
+end=43578
+loop_start=35612
+loop_end=39646
+
+<group>
+pan=100
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Trill G6 -L.wav
+pitch_keycenter=91
+offset=0
+end=70529
+loop_start=52212
+loop_end=59576

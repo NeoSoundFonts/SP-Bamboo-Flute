@@ -1,0 +1,24 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Bamboo Flute.sf2
+// Author    : Simone Piervergili
+// Copyright : Libre
+// Date      : 2026/08/12
+// Comment   : 
+
+<group>
+ampeg_release=0.400073
+loop_mode=loop_continuous
+ampeg_attack=0.001
+amplfo_freq=8.176
+fillfo_freq=8.176
+pitchlfo_freq=8.176
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Shaku-like 2.wav
+pitch_keycenter=77
+offset=0
+end=80793
+loop_start=70745
+loop_end=78709
